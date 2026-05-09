@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>#StopCiberbullying | Juntos por un Internet Más Seguro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    body { font-family: 'Inter', system_ui, sans-serif; }
+    .title-font { font-family: 'Poppins', sans-serif; }
+    .hero { background: linear-gradient(135deg, #1e3a8a 0%, #6d28d9 100%); }
+    .card-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+    .card-hover:hover { transform: translateY(-12px); box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15); }
+    .stat-number { font-size: 3.5rem; line-height: 1; }
+    .poster { transition: all 0.3s ease; }
+    .poster:hover { transform: scale(1.05); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-shield-halved text-3xl text-indigo-600"></i>
+        <h1 class="text-2xl font-bold title-font text-indigo-700">#StopCiberbullying</h1>
+      </div>
+      <div class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="#que-es" class="hover:text-indigo-600 transition">¿Qué es?</a>
+        <a href="#historias" class="hover:text-indigo-600 transition">Historias</a>
+        <a href="#quiz" class="hover:text-indigo-600 transition">Test</a>
+        <a href="#prevencion" class="hover:text-indigo-600 transition">Prevención</a>
+        <a href="#carteles" class="hover:text-indigo-600 transition">Carteles</a>
+        <a href="#compromiso" class="hover:text-indigo-600 transition">Compromiso</a>
+      </div>
+      <button onclick="toggleDarkMode()" class="p-3 rounded-xl hover:bg-gray-100 transition">
+        <i id="theme-icon" class="fa-solid fa-moon text-xl"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero text-white py-28 text-center">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-6xl md:text-7xl font-bold title-font mb-6 leading-tight">
+        Las palabras en internet<br>también pueden herir
+      </h2>
+      <p class="text-2xl mb-10">El ciberbullying es violencia. <span class="font-semibold">Seamos parte de la solución.</span></p>
+      
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#compromiso" class="bg-white text-indigo-700 px-10 py-4 rounded-2xl font-semibold text-lg hover:bg-indigo-100 transition">
+          Yo me comprometo →
+        </a>
+        <a href="#quiz" class="border-2 border-white px-10 py-4 rounded-2xl font-semibold text-lg hover:bg-white/10 transition">
+          Haz el test rápido
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contadores -->
+  <section class="py-12 bg-white border-b">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div><span id="stat1" class="stat-number text-red-600 font-bold">0</span><span class="text-4xl text-red-600">%</span><p class="mt-2 text-gray-600">de jóvenes afectados</p></div>
+      <div><span id="stat2" class="stat-number text-orange-600 font-bold">0</span><p class="mt-2 text-gray-600">veces más riesgo de depresión</p></div>
+      <div><span id="stat3" class="stat-number text-red-600 font-bold">0</span><p class="mt-2 text-gray-600">consideran el suicidio</p></div>
+      <div><span id="stat4" class="stat-number text-emerald-600 font-bold">1</span><span class="text-4xl text-emerald-600"> de 4</span><p class="mt-2 text-gray-600">no pide ayuda</p></div>
+    </div>
+  </section>
+
+  <!-- Historias Reales (Anónimas) -->
+  <section id="historias" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center title-font mb-12">Historias Reales</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card-hover bg-gradient-to-br from-indigo-50 to-white p-8 rounded-3xl border border-indigo-100">
+          <p class="italic text-lg">"Me crearon perfiles falsos con fotos mías editadas. Pasé meses sin querer salir de casa."</p>
+          <p class="mt-6 text-sm font-medium">- Ana, 16 años</p>
+        </div>
+        <div class="card-hover bg-gradient-to-br from-purple-50 to-white p-8 rounded-3xl border border-purple-100">
+          <p class="italic text-lg">"Un grupo de mi clase me excluía de todos los chats. Me sentía invisible y sola."</p>
+          <p class="mt-6 text-sm font-medium">- Mateo, 15 años</p>
+        </div>
+        <div class="card-hover bg-gradient-to-br from-rose-50 to-white p-8 rounded-3xl border border-rose-100">
+          <p class="italic text-lg">"Me amenazaban con difundir conversaciones privadas. Tenía miedo de contárselo a mis papás."</p>
+          <p class="mt-6 text-sm font-medium">- Sofía, 17 años</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Test Interactivo -->
+  <section id="quiz" class="py-20 bg-indigo-50">
+    <div class="max-w-2xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center title-font mb-10">¿Estás viviendo ciberbullying?</h2>
+      <div id="quiz-container" class="bg-white rounded-3xl shadow-xl p-10"></div>
+    </div>
+  </section>
+
+  <!-- Prevención -->
+  <section id="prevencion" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center title-font mb-12">Cómo Actuar</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card-hover bg-white p-8 rounded-3xl shadow border">
+          <div class="text-5xl mb-6">🛡️</div>
+          <h3 class="text-2xl font-semibold mb-3">Protege tu privacidad</h3>
+          <p>Perfiles privados y no compartas datos personales.</p>
+        </div>
+        <div class="card-hover bg-white p-8 rounded-3xl shadow border">
+          <div class="text-5xl mb-6">🗣️</div>
+          <h3 class="text-2xl font-semibold mb-3">Sé un Upstander</h3>
+          <p>Apoya a quien está sufriendo y reporta el contenido.</p>
+        </div>
+        <div class="card-hover bg-white p-8 rounded-3xl shadow border">
+          <div class="text-5xl mb-6">📵</div>
+          <h3 class="text-2xl font-semibold mb-3">Bloquea y denuncia</h3>
+          <p>Usa las herramientas de cada red social.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería de Carteles -->
+  <section id="carteles" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center title-font mb-12">Carteles para Compartir</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="poster bg-gradient-to-br from-purple-600 to-indigo-600 p-8 rounded-3xl text-center cursor-pointer" onclick="alert('Cartel 1 copiado al portapapeles (en versión real se descargaría)')">
+          <p class="text-2xl font-bold">Las palabras duelen.<br>Usa las tuyas con responsabilidad.</p>
+          <p class="mt-8 text-sm opacity-75">#StopCiberbullying</p>
+        </div>
+        <div class="poster bg-gradient-to-br from-rose-600 to-pink-600 p-8 rounded-3xl text-center cursor-pointer" onclick="alert('Cartel 2 copiado al portapapeles')">
+          <p class="text-2xl font-bold">Si no lo dirías en persona,<br>no lo escribas en internet.</p>
+          <p class="mt-8 text-sm opacity-75">#StopCiberbullying</p>
+        </div>
+        <div class="poster bg-gradient-to-br from-emerald-600 to-teal-600 p-8 rounded-3xl text-center cursor-pointer" onclick="alert('Cartel 3 copiado al portapapeles')">
+          <p class="text-2xl font-bold">Sé amable,<br>el mundo ya es suficientemente duro.</p>
+          <p class="mt-8 text-sm opacity-75">#StopCiberbullying</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de Compromiso -->
+  <section id="compromiso" class="py-20 bg-white">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold title-font mb-6">Yo me Comprometo a...</h2>
+      <p class="text-xl mb-10">Ser parte del cambio. ¿Te unes?</p>
+      
+      <form id="commit-form" class="bg-gray-50 p-10 rounded-3xl">
+        <input type="text" id="nombre" placeholder="Tu nombre o apodo" class="w-full p-4 rounded-2xl border mb-6 focus:outline-none focus:border-indigo-500">
+        <button type="button" onclick="firmarCompromiso()" 
+                class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-5 rounded-2xl text-xl font-semibold hover:from-indigo-700 hover:to-purple-700 transition">
+          Firmar Compromiso
+        </button>
+      </form>
+      
+      <div id="firmas" class="mt-10 text-sm text-gray-500"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-16 text-center">
+    <p class="text-2xl font-medium mb-6">Comparte esta página y ayuda a crear un internet más amable</p>
+    <div class="flex justify-center gap-8 text-4xl mt-8">
+      <a href="https://twitter.com/intent/tweet?text=Estoy%20contra%20el%20ciberbullying%20%23StopCiberbullying" target="_blank" class="hover:text-sky-400">𝕏</a>
+      <a href="https://www.instagram.com/" target="_blank" class="hover:text-pink-500">📷</a>
+      <a href="https://wa.me/?text=Revisa%20esta%20página%20contra%20el%20ciberbullying" target="_blank" class="hover:text-emerald-400">💬</a>
+    </div>
+    <p class="mt-12 text-gray-500">Hecho con ❤️ para una generación más segura</p>
+  </footer>
+
+  <!-- Botón flotante -->
+  <button onclick="window.scrollTo({top:0, behavior:'smooth'})" 
+          class="fixed bottom-8 right-8 bg-indigo-600 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center text-2xl hover:bg-indigo-700 transition">
+    ↑
+  </button>
+
+  <script>
+    // Dark Mode
+    function toggleDarkMode() {
+      document.documentElement.classList.toggle('dark');
+      const icon = document.getElementById('theme-icon');
+      icon.classList.toggle('fa-moon');
+      icon.classList.toggle('fa-sun');
+    }
+
+    // Contadores animados
+    function animateCounters() {
+      const counters = [
+        { id: 'stat1', target: 70 },
+        { id: 'stat2', target: 3 },
+        { id: 'stat3', target: 25 }
+      ];
+      counters.forEach(counter => {
+        let count = 0;
+        const element = document.getElementById(counter.id);
+        const increment = Math.ceil(counter.target / 60);
+        const timer = setInterval(() => {
+          count += increment;
+          if (count >= counter.target) {
+            element.textContent = counter.target;
+            clearInterval(timer);
+          } else element.textContent = count;
+        }, 25);
+      });
+    }
+
+    // Test
+    let currentQuestion = 0;
+    const questions = [
+      { q: "¿Recibes mensajes que te hacen sentir mal frecuentemente?", yes: "Es una señal importante de ciberbullying." },
+      { q: "¿Han compartido tus fotos o información privada sin permiso?", yes: "Esto es una forma grave de acoso." }
+    ];
+
+    function loadQuiz() {
+      const container = document.getElementById('quiz-container');
+      container.innerHTML = `
+        <p class="text-xl mb-8 text-center">${questions[currentQuestion].q}</p>
+        <div class="flex justify-center gap-6">
+          <button onclick="answerQuiz(true)" class="px-12 py-4 bg-red-500 text-white rounded-2xl font-semibold hover:bg-red-600">Sí</button>
+          <button onclick="answerQuiz(false)" class="px-12 py-4 bg-gray-200 rounded-2xl font-semibold hover:bg-gray-300">No</button>
+        </div>
+        <div id="quiz-result" class="mt-10 text-center min-h-[70px]"></div>
+      `;
+    }
+
+    function answerQuiz(answer) {
+      const result = document.getElementById('quiz-result');
+      result.innerHTML = `<p class="text-lg font-medium ${answer ? 'text-red-600' : 'text-emerald-600'}">
+        ${answer ? questions[currentQuestion].yes : '¡Excelente! Sigue cuidándote.'}
+      </p>`;
+      setTimeout(() => {
+        currentQuestion = (currentQuestion + 1) % questions.length;
+        loadQuiz();
+      }, 2800);
+    }
+
+    // Compromiso
+    let firmasCount = 1247;
+    function firmarCompromiso() {
+      const nombre = document.getElementById('nombre').value.trim() || "Anónimo";
+      firmasCount++;
+      document.getElementById('firmas').innerHTML = `
+        <p class="text-emerald-600 font-medium">¡Gracias, <span class="font-bold">${nombre}</span>!</p>
+        <p>${firmasCount} personas ya se han comprometido ❤️</p>
+      `;
+      document.getElementById('commit-form').reset();
+    }
+
+    // Inicializar
+    window.onload = () => {
+      animateCounters();
+      loadQuiz();
+    };
+  </script>
+</body>
+</html>
